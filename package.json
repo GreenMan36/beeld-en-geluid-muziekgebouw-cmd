@@ -1,0 +1,20 @@
+{
+  "name": "meike-renesus",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@vueuse/integrations": "^14.1.0",
+    "@vueuse/nuxt": "14.1.0",
+    "idb-keyval": "^6.2.2",
+    "nuxt": "^4.2.2",
+    "vue": "^3.5.26",
+    "vue-router": "^4.6.4"
+  }
+}
